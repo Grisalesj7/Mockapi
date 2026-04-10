@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Productos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="formulario-productos">
+        <h3>Registrar Nuevo Producto</h3>
+        <input type="text" id="ref" placeholder="Referencia (ej: P001)">
+        <input type="text" id="nom" placeholder="Nombre del producto">
+        <input type="number" id="pre" placeholder="Precio">
+        <input type="number" id="sto" placeholder="Stock">
+        <select id="est">
+            <option value="Disponible">Disponible</option>
+            <option value="Agotado">Agotado</option>
+        </select>
+        <button onclick="crearProducto()">Guardar Producto</button>
+    </div>
+
+    <div class="contenedor-lista">
+        <button id="btn-cargar" onclick="obtenerProductos()">Cargar Inventario</button>
+        <ul id="listaProductos"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
